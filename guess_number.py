@@ -29,7 +29,7 @@ def game(name="Player1"):
             nonlocal Python_wins
             if player == python:
                 player_wins += 1
-                return f"{name.capitalize()},\nYou guessed it\nGreat work "
+                return f"{name.capitalize()},\nYou guessed it\nGreat work! "
 
             else:
                 Python_wins += 1
